@@ -20,6 +20,7 @@ Welcome to the NIRVANA wiki!
 | Styling        | <img src="https://img.shields.io/badge/emotion-06B6D4?style=flat&logo=emotion&logoColor=white"/> |
 | API            | <img src="https://img.shields.io/badge/axios-5A29E4?style=flat&logo=axios&logoColor=white"/> |
 | Code Formatter | <img src="https://img.shields.io/badge/eslint-4B32C3?style=flat&logo=eslint&logoColor=white"/> <img src="https://img.shields.io/badge/prettier-F7B93E?style=flat&logo=prettier&logoColor=white"/>|
+| Design          | <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=Figma&logoColor=white"/> |
 
 ## 저희 팀원들을 소개합니다!
 <table>
