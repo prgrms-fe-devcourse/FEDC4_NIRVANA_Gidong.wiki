@@ -9,14 +9,11 @@
 <hr/>
 
 ### 🏃 주간 스프린트
-<details>
-  <summary>🏃스프린트</summary>
-  <ul>
-    <li><a href="#">📝 1차</a></li>
-    <li><a href="#">📝 2차</a></li>
-    <li><a href="#">📝 3차</a></li>
-  </ul>
-</details>
+<ul>
+  <li><a href="#">📝 1차</a></li>
+  <li><a href="#">📝 2차</a></li>
+  <li><a href="#">📝 3차</a></li>
+</ul>
 
 ### [💬 중간 회고](https://github.com/prgrms-fe-devcourse/FEDC4_NIRVANA_Gidong/wiki/%EC%A4%91%EA%B0%84-%ED%9A%8C%EA%B3%A0)
 
