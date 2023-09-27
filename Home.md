@@ -1,1 +1,25 @@
-Welcome to the FEDC4_NIRVANA_Gidong wiki!
+Welcome to the NIRVANA wiki!
+
+## NIRVANA는 어떤 서비스 인가요?
+- `NIRVANA`는 `명상`하고 느낀 감정을 `기록`, `공유`할 수 있는 SNS에요.
+- 사용자들은 서로의 명상 경험을 공유하고, 더 양질의 명상 경험을 위한 동기부여를 얻을 수 있어요.
+- 집중, 불안, 자유, 휴식, 스트레스 같이 여러 감정이나 상황에 맞게 명상할 수 있어요.
+> 자세한 기능은 [배포페이지]() 링크에 접속해서 사용하시거나, [사용 설명서]() 문서를 확인해주세요.
+
+## 저희 팀원들을 소개합니다!
+<table>
+ <tr>
+    <td align="center"><a href="https://github.com/imb96"><img src="https://avatars.githubusercontent.com/imb96" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/hyesung99"><img src="https://avatars.githubusercontent.com/hyesung99" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/nayeon-hub"><img src="https://avatars.githubusercontent.com/nayeon-hub" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/suyeon1218"><img src="https://avatars.githubusercontent.com/suyeon1218" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/sscoderati"><img src="https://avatars.githubusercontent.com/sscoderati" width="130px;" alt=""></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/imb96"><b>김민재</b></a></td>
+    <td align="center"><a href="https://github.com/hyesung99"><b>김혜성</b></a></td>
+    <td align="center"><a href="https://github.com/nayeon-hub"><b>박나연<b></b></a></td>
+    <td align="center"><a href="https://github.com/suyeon1218"><b>조수연</b></a></td>
+    <td align="center"><a href="https://github.com/sscoderati"><b>홍창기</b></a></td>
+  </tr>
+</table>
