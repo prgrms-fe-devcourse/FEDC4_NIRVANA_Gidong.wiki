@@ -6,3 +6,20 @@
 ### [👨‍💻 유저 스토리](https://github.com/prgrms-fe-devcourse/FEDC4_NIRVANA_Gidong/wiki/%EC%9C%A0%EC%A0%80-%EC%8A%A4%ED%86%A0%EB%A6%AC)
 ### [📏 GitHub 규칙](https://github.com/prgrms-fe-devcourse/FEDC4_NIRVANA_Gidong/wiki/GItHub-%EA%B7%9C%EC%B9%99)
 ### [🦾 개발 서버 구동](https://github.com/prgrms-fe-devcourse/FEDC4_NIRVANA_Gidong/wiki/%EA%B0%9C%EB%B0%9C-%EC%84%9C%EB%B2%84-%EA%B5%AC%EB%8F%99-%EB%B0%A9%EB%B2%95)
+<hr/>
+
+### 🏃 주간 스프린트
+<details>
+  <summary>🏃스프린트</summary>
+  <ul>
+    <li><a href="#">📝 1차</a></li>
+    <li><a href="#">📝 2차</a></li>
+    <li><a href="#">📝 3차</a></li>
+  </ul>
+</details>
+
+### 💬 중간 회고
+
+### 🙌 중간 발표
+
+### 🚀 최종 발표
