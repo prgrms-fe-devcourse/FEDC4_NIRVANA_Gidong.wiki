@@ -20,6 +20,6 @@
 
 ### [💬 중간 회고](https://github.com/prgrms-fe-devcourse/FEDC4_NIRVANA_Gidong/wiki/%EC%A4%91%EA%B0%84-%ED%9A%8C%EA%B3%A0)
 
-### 🙌 중간 발표
+### [🙌 중간 발표](https://github.com/prgrms-fe-devcourse/FEDC4_NIRVANA_Gidong/wiki/%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C)
 
 ### 🚀 최종 발표
