@@ -11,6 +11,16 @@ Welcome to the NIRVANA wiki!
 - NIRVANA는 명상 기록 공유 SNS로, 사용자가 명상을 하지 않으면 글을 작성할 수 없도록 설계되었어요. 
 - 이를 통해 사용자는 더 많은 명상을 시도하게 되고, 명상을 통해 내면의 평화를 찾을 수 있어요. 
 
+## 어떤 기술을 사용했나요?
+| Types       | Techs                               |
+| -------------- | ----------------------------------- |
+| Language       | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=TypeScript&logoColor=white"/> |
+| Library    | <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=React&logoColor=white"/> <img src="https://img.shields.io/badge/React Query-FF4154?style=flat&logo=React Query&logoColor=white"/> <img src="https://img.shields.io/badge/React Router-CA4245?style=flat&logo=React Router&logoColor=white"/> <img src="https://img.shields.io/badge/Recoil-5965E1?style=flat&logo=Recoil&logoColor=white"/>
+| Bundler        | <img src="https://img.shields.io/badge/vite-646CFF?style=flat&logo=vite&logoColor=white"/> |
+| Styling        | <img src="https://img.shields.io/badge/emotion-06B6D4?style=flat&logo=emotion&logoColor=white"/> |
+| API            | <img src="https://img.shields.io/badge/axios-5A29E4?style=flat&logo=axios&logoColor=white"/> |
+| Code Formatter | <img src="https://img.shields.io/badge/eslint-4B32C3?style=flat&logo=eslint&logoColor=white"/> <img src="https://img.shields.io/badge/prettier-F7B93E?style=flat&logo=prettier&logoColor=white"/>|
+
 ## 저희 팀원들을 소개합니다!
 <table>
  <tr>
